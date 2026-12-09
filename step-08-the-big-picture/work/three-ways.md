@@ -1,0 +1,16 @@
+# Three ways of working with AI: what happened in one session
+
+The same Copperleaf payments work, met in three ways. The rungs come from the ladder of interaction in the book's [Preface](https://agentfactory.panaversity.org/preface/) (chatbots are prompted, agents are delegated tasks, AI Workers are managed) and are explained in [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/).
+
+| | What I typed | What came back | Which rung of the ladder | What my job became |
+| --- | --- | --- | --- | --- |
+| **Chatbot question** | One message asking for a description, in under 200 words, of how "find the payments that need a person" would work as a standing responsibility of an AI worker. It said not to set anything up. | A short written description: what starts it, what it reads, what it may and may not do, who checks it and who it answers to. No file was opened or changed. | **Chatbot: prompted.** The unit I handed over was a message, and the answer was a reply for me to read and use. | **Asking.** I asked a question, then read the reply and decided what to do with it. |
+| **Delegated task** | A whole job in one message: using three named files, list last week's payments that need a person, with the reason for each. It said to save nothing and just show me. | The agent read AGENTS.md, the brief and the three files, then returned a table of seven payments, each with a reason and a policy section. It also listed one payment it left off the list, and what it had not checked. It saved nothing. | **Agent: delegated a task.** The unit was a task, and a finished output came back. | **Checking.** I check each flagged payment against its rows, the policy and the figures before anything is used. |
+| **Standing responsibility** | The rules I set at the start of the session: work only in the clone, never commit or push, never send, pay or delete anything, only draft, ask me if a task seems to need any of those, and tell me the plan before a big job. The brief and the policy give the same limits. | In this session, only a design: a weekly trigger, what the worker reads, what it may and may not do, and who checks it and answers for it. Nothing was set up or run. | **AI Worker: managed.** The unit would be a role, with recurring results and evidence. | **Setting limits and reviewing.** I would set the limits once, then review each week's results and decide whether the rules need to change. |
+
+## Notes
+
+- **The third row is a design, not something that ran.** I only asked for it to be described, and nothing is scheduled. What I actually did in this session was the first two rows, plus writing down the limits a worker would work within.
+- **A person is in the loop on every row.** Whatever the rung, nothing goes to a customer, and the Credit Controller and the Finance Manager check and approve (policy 5.3, 8.3, 10.4).
+- **The brief job is not done.** I have not started the overnight statement pack in `step-05-overnight-client-job/work/brief.md`, because I'm waiting for the plan and go-ahead first.
+- **Nothing here is committed or pushed.** I will review the file and commit it in GitHub Desktop.

@@ -170,8 +170,8 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 - **45 days, final notice, signed by the Finance Manager:** INV-4161, Harbourline (58 days).
 - **35 days, phone call:** INV-4193, Harbourline (38 days); INV-4196, Pocket Espresso (37 days).
 - **21 days, second reminder with a statement:** INV-4207, Harbourline (29 days); INV-4206, Pocket Espresso (29 days).
-- **7 days, friendly reminder:** INV-4217 Seven Bridges (19), INV-4220 Riverside (17; leave it out if you applied Riverside's payment), INV-4221 Maple Court (16), INV-4224 Westgate (15), INV-4231 Westgate (9), INV-4234 Fig & Honey (8).
-- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week.
+- **7 days, friendly reminder:** INV-4217 Seven Bridges (19), INV-4220 Riverside (17; its payment is still unconfirmed), INV-4221 Maple Court (16), INV-4224 Westgate (15), INV-4231 Westgate (9), INV-4234 Fig & Honey (8).
+- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week, including Westgate's INV-4197 and INV-4256, which PAY-9038 cleared once Rosa approved it in step 02. If INV-4197 is on your list at 36 days, your figures left out Rosa's decisions: go back to step 02.
 
 </details>
 

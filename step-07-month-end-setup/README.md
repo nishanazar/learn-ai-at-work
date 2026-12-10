@@ -69,7 +69,7 @@ You don't need to read code. You check a script the way an accountant checks a c
 I'm doing Step 07 of the bootcamp. Make two files, and nothing else yet:
 
 1. step-07-month-end-setup/work/month-end/instructions.md: standing instructions for Copperleaf's month-end receivables report. Inputs: copperleaf/invoices.csv, copperleaf/payments-week-44.csv, copperleaf/customers.csv, the policy, and work/month-end/corrections.csv. Rules: apply a payment only when payer, reference and amount match one open invoice exactly, or when corrections.csv confirms it (policy 8.1); hold everything else as unallocated; age every open invoice as of the run date; keep disputed invoices out of the bands; draft only, send nothing; say at the top which files and policy version were used.
-2. step-07-month-end-setup/work/month-end/corrections.csv, with the columns payment_id, invoice_no, confirmed_by, date and note, and no rows yet.
+2. step-07-month-end-setup/work/month-end/corrections.csv, with the columns payment_id, invoice_no, amount, confirmed_by, date and note, and one row for each payment Rosa approved in step-02-three-deliverables/work/my-checks.md under "Rosa's decisions" (one row for each invoice a payment pays), confirmed by Rosa on 2 November 2026.
 
 Show me both before saving. Never commit or push.
 ```
@@ -98,7 +98,7 @@ Run build_report.py with the run date 2026-11-02, the first working morning of N
 **6. Fix it by hand, then run again.** Riverside Deli's payment with the reference "OCT STATEMENT" was unallocated. Pretend Ben has now phoned Riverside, and they confirmed it pays INV-4220. Add one row to `work/month-end/corrections.csv` by asking Claude:
 
 ```text
-Add a row to corrections.csv: PAY-9037 pays INV-4220, confirmed by Ben by phone on 2 November 2026. Change nothing else.
+Add a row to corrections.csv: PAY-9037 pays INV-4220 in full (495.46), confirmed by Ben by phone on 2 November 2026. Change nothing else.
 ```
 
 Run the script again. Check that only what should change did: INV-4220 is no longer open, the 1 to 30 days band and the total open each fall by that amount, and the unallocated total falls by the same amount.

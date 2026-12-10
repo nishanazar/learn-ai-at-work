@@ -154,10 +154,10 @@ Use this to confirm your own checks, not to replace them. If your figures differ
   - **PAY-9037**: no invoice reference, though the amount equals INV-4220. Propose it, and confirm before applying (section 8.1 forbids guesswork).
   - **PAY-9038**: one payment for two invoices, INV-4256 and INV-4197, as the remittance email (`emails/04`) confirms.
   - **PAY-9039**: a duplicate of PAY-9001.
-  - **PAY-9040**: pays INV-4122, which was already paid in July.
+  - **PAY-9040**: pays INV-4122, which the ledger already shows as paid in full.
   - **PAY-9041**: from a payer who isn't a customer.
   - **PAY-9042**: quotes INV-9999, which doesn't exist.
-- Money left unallocated: **2,413.22** if Riverside's 495.46 is held, or **1,917.76** if you applied it with a clear note.
+- Nothing marked "needs a person" is applied in this step, so all eight payments, **5,583.37** in all, wait for a person. Rosa decides on them at the start of step 02.
 
 </details>
 

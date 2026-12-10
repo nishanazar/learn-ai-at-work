@@ -2,9 +2,9 @@
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Practise the judgment that stays yours when AI writes the first draft. Harbourline Hotels Group has invoices more than 70 days overdue and asks Copperleaf to keep delivering. With the AI's help, you write Amira a decision note: the recommendation, its evidence and assumptions, the traps you checked for, what would change the answer, and who decides. This step ends the milestone that PCAO-F's first exam tests, so you also sit the book's Basic Concepts sample exam.
+Practise the judgment that stays yours when AI writes the first draft. Harbourline Hotels Group has invoices more than 70 days overdue and asks Copperleaf to keep delivering. With the AI's help, you write Rosa and Amira a decision note: the recommendation, its evidence and assumptions, the traps you checked for, what would change the answer, and who decides. This step ends the milestone that PCAO-F's first exam tests, so you also sit the book's Basic Concepts sample exam.
 
-> 🍃 **Copperleaf's ask:** Harbourline Hotels Group, one of Copperleaf's biggest customers, has invoices more than 70 days overdue and asks Copperleaf to keep delivering. Amira has to decide whether to stop its deliveries, and wants a note she can trust.
+> 🍃 **Copperleaf's ask:** Harbourline Hotels Group, one of Copperleaf's biggest customers, has invoices more than 70 days overdue and asks Copperleaf to keep delivering. Rosa, the Finance Manager, has to decide whether to put the account on hold and stop its deliveries, and Amira, the Owner, must be told. Both want a note they can trust.
 
 > ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 6, after instruction 9, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Sit the sample exam (instruction 10) in one sitting, against the clock.
 
@@ -27,7 +27,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 
 AI now writes the first draft of most analysis. A fluent draft with a clear recommendation is very easy to accept, and that is the risk: the book calls handing over your judgment along with the work **surrender**. The habit that prevents it is the **checkpoint**: four questions you ask of any output before you act on it (what exactly is claimed, what is it based on, what is assumed, what would change it), followed by naming who decides.
 
-Harbourline is a real judgment. The policy points one way, the customer relationship pulls the other, and Amira, not the AI, has to choose. Your note must make the choice clear, with every figure checked, every assumption labelled and the decider named.
+Harbourline is a real judgment. The policy points one way, the customer relationship pulls the other, and a person, not the AI, has to choose: under the policy, Rosa approves a hold and Amira is told. Your note must make the choice clear, with every figure checked, every assumption labelled and the decider named.
 
 ## What you will learn
 
@@ -114,7 +114,7 @@ Note in `NOTES.md` whether the framing changed the answer.
 **9. Write the decision note.** Paste:
 
 ```text
-Now write step-12-critical-thinking/work/harbourline-decision.md, one page, for Amira:
+Now write step-12-critical-thinking/work/harbourline-decision.md, one page, for Rosa and Amira:
 - The decision, and who makes it (cite the policy section).
 - The facts, each with its source file, using only what I checked in work/claims.md.
 - The options (at least: hold now; hold with a route to lift it; keep delivering), and what the policy says about each.
@@ -156,7 +156,7 @@ Then read every line against `claims.md`, and fix anything you didn't check.
 - Its limit is above 10,000, so the Owner is told the same day (4.3). Only the Finance Manager may lift a hold, and only when the cause is cleared or a **written payment plan** is agreed (4.4). Harbourline's email offers exactly such a plan.
 - **The trap:** Station Square's INV-4118 was 85 days overdue before last week, but PAY-9016 paid it on 29 October, so no hold applies to Station Square now.
 
-A defensible note recommends the hold now, with a route to lift it once a written plan is signed, and names Amira as the decider. Recommending that deliveries carry on without a written plan is a choice you may make, but the note must say it departs from the policy.
+A defensible note recommends the hold now, with a route to lift it once a written plan is signed, and names the decider: Rosa, the Finance Manager, approves the hold and is the only one who may lift it (4.3, 4.4), and Amira, the Owner, is told the same day. Recommending that deliveries carry on without a written plan is a choice you may make, but the note must say it departs from the policy.
 
 </details>
 
